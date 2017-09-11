@@ -1,4 +1,4 @@
-[< Pattern Library](https://github.com/NHSLeadership/nightingale/wiki/Nightingale-Design-Pattern-Library)
+[[< Pattern Library|Home]]
 ### Overview
 
 - Copy consists of the content written on topics and should be written in such a way that is the tone of voice of the academy.

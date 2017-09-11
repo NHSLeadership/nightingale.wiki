@@ -9,7 +9,7 @@ The design system hierarchy:
 ## Element Patterns
 
 * [Fonts](https://github.com/NHSLeadership/nightingale/wiki/Fonts)
-* [Headings]
+* [Headings](https://github.com/NHSLeadership/nightingale/wiki/Headings)
 * ...
 
 ## Component Patterns

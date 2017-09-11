@@ -1,4 +1,4 @@
-This collection is maintained by the [NHS Leadership Academy Digital team](mailto: digital@leadershipacademy.nhs.uk).
+This collection is maintained by the [NHS Leadership Academy Digital team](mailto:digital@leadershipacademy.nhs.uk).
 
 Nightingale Design Patterns is a collection of documentation to guide you through use of Nightingale as a design framework system.
 

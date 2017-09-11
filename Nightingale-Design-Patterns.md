@@ -8,36 +8,38 @@ The design system hierarchy:
 
 ## Element Patterns
 
-Fonts
-Headings ...
-Component Patterns
+* [Fonts]
+* [Headings]
+* ...
 
 ## Component Patterns
 
-Buttons
-Media ...
-Module Patterns
+* Buttons
+* Media 
+* ...
 
 ## Module Patterns
 
-Headers
-Ribbons ...
-Page Patterns
+* Headers
+* Ribbons
+* ...
 
 ## Page Patterns
 
-Dashboard
-Contact ...
-Flow Patterns
+* Dashboard
+* Contact 
+* ...
 
 ## Flow Patterns
 
-Applications
-Programmes ...
-Platform Patterns
+* Applications
+* Programmes
+* ...
 
 ## Platform Patterns
 
-Moodle
-Wordpress ...
-Misc.
+* Moodle
+* Wordpress 
+* ...
+
+## Misc.

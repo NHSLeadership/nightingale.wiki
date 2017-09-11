@@ -1,31 +1,30 @@
+# Fonts
+### Overview
 
-Font
-Overview
-
-Use Frutiger LT Pro web font as the primary font for all digital branding, with the fall back of Sans Serif fonts for in-compatible platforms.
+Use **Frutiger LT Pro** web font as the primary font for all digital branding, with the fall back of **Sans Serif** fonts.
 
 
-When to use this pattern
+### When to use this pattern
 
 Frutiger LT Pro should be used at all times in copy through out digital presence on NHS platfroms.
 This is necessary to enforce the trusted NHS brand.
 
 
-When NOT to use this pattern
+### When **NOT** to use this pattern
 
 The only time when Frutiger LT Pro is not used is when the users platform cannot support it for some reason and then it should default to Sans Serif default fonts as a replacement.
 
 
-How it works
+### How it works
 
 The web font Frutiger LT Pro can be downloaded at fonts.com
 
 
-Research on this pattern
-- NHS Identity - Fonts
+### Research on this pattern
+- [NHS Identity - Fonts](https://www.england.nhs.uk/nhsidentity/identity-guidelines/fonts/)
 
 
-Related patterns
+### Related patterns
 - +Headings
 - +Paragraphs
 - +Links 

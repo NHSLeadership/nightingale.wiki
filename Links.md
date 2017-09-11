@@ -1,25 +1,30 @@
 [< Pattern Library](https://github.com/NHSLeadership/nightingale/wiki/Nightingale-Design-Pattern-Library)
 ### Overview
 
-- Heading tags create a clear hierarchy over content copy.
+- Text Links create a hyperlink to other content either on the same page, another or a different site entirely. 
 
-<img width="612" alt="image" src="https://user-images.githubusercontent.com/23170050/30280662-3eb964c0-9708-11e7-9d1e-b55f8fe0462e.png">
+<img width="665" alt="image-3" src="https://user-images.githubusercontent.com/23170050/30282450-475851cc-970d-11e7-98f7-502b924a33ec.png">
 
 
 ### When to use this pattern
 
-- Use headings to title a section or page of content.
+- Links can be used either as a heading, inline copy.
+
+Heading links:
+
+- Use text links to create a hyperlink to relative content highlighted.
+
+Inline links:
+
+- Use text links to create a hyperlink to relative content highlighted.
 
 
 ### How it works
 
-
-- Use Frutiger LT Pro Bold.
-- Use sentence case for headings.
-- Use headings consistently to create a clear hierarchy.
-- h1 defines the most important heading. h6 defines the least important heading.
-- Use #231F20 for all headings.
-
+- Links within body copy should be blue and underlined.
+- Links without surrounding text should not have a full stop at the end.
+- All links have a hover state for desktop at 50% opacity.
+- Inline tapped, clicked or visited links should turn purple and be underlined.
 
 
 ### Research on this pattern
@@ -28,6 +33,6 @@
 
 ### Related patterns
 
-- Paragraphs 
-- Links 
+- Headings
+- Paragraphs  
 - Lists 

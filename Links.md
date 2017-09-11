@@ -1,4 +1,4 @@
-[< Pattern Library](https://github.com/NHSLeadership/nightingale/wiki/Nightingale-Design-Pattern-Library)
+[[< Pattern Library|Home]]
 ### Overview
 
 - Text Links create a hyperlink to other content either on the same page, another or a different site entirely. 

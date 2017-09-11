@@ -17,7 +17,7 @@
 - Use Frutiger LT Pro Bold.
 - Use sentence case for headings.
 - Use headings consistently to create a clear hierarchy.
-- <h1> defines the most important heading. <h6> defines the least important heading.
+- h1 defines the most important heading. h6 defines the least important heading.
 - Use #231F20 for all headings.
 
 

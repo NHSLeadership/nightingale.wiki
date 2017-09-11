@@ -25,6 +25,6 @@ This is necessary to enforce the trusted NHS brand.
 
 
 ### Related patterns
-- [Headings]
+- [[Headings]] 
 - [Paragraphs]
 - [Links] 

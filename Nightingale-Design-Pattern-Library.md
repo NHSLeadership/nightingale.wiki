@@ -10,7 +10,10 @@ The design system hierarchy:
 
 * [Fonts](https://github.com/NHSLeadership/nightingale/wiki/Fonts)
 * [Headings](https://github.com/NHSLeadership/nightingale/wiki/Headings)
-* [Paragraphs]
+* [Paragraphs]()
+* [Links]()
+* [Lists]()
+* [Copy]()
 ...
 
 ## Component Patterns

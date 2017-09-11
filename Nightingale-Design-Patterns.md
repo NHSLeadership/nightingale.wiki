@@ -8,7 +8,7 @@ The design system hierarchy:
 
 ## Element Patterns
 
-* [Fonts]
+* [Fonts](https://github.com/NHSLeadership/nightingale/wiki/Fonts)
 * [Headings]
 * ...
 

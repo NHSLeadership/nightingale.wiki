@@ -11,7 +11,7 @@ The design system hierarchy:
 * [Fonts](https://github.com/NHSLeadership/nightingale/wiki/Fonts)
 * [Headings](https://github.com/NHSLeadership/nightingale/wiki/Headings)
 * [Paragraphs](https://github.com/NHSLeadership/nightingale/wiki/Paragraphs)
-* [Links]()
+* [Links](https://github.com/NHSLeadership/nightingale/wiki/Links)
 * [Lists]()
 * [Copy]()
 ...

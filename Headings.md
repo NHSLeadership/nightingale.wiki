@@ -1,4 +1,4 @@
-[< Pattern Library](https://github.com/NHSLeadership/nightingale/wiki/Nightingale-Design-Pattern-Library)
+[[< Pattern Library|Home]]
 ### Overview
 
 - Heading tags create a clear hierarchy over content copy.

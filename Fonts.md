@@ -1,4 +1,4 @@
-[< Pattern Library](https://github.com/NHSLeadership/nightingale/wiki/Nightingale-Design-Pattern-Library)
+[[< Pattern Library|Home]]
 ### Overview
 
 - Use [**Frutiger LT Pro**](https://www.fonts.com/font/linotype/frutiger) web font as the primary font for all digital branding, with the fall back of **Sans Serif** fonts.

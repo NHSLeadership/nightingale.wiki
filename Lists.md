@@ -1,4 +1,4 @@
-[< Pattern Library](https://github.com/NHSLeadership/nightingale/wiki/Nightingale-Design-Pattern-Library)
+[[< Pattern Library|Home]]
 ### Overview
 
 - Lists show the user an easier format to digest content either in bullet points or numbered steps. 

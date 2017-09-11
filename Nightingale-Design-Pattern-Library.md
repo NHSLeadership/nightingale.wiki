@@ -14,7 +14,7 @@ The design system hierarchy:
 * [Links](https://github.com/NHSLeadership/nightingale/wiki/Links)
 * [Lists](https://github.com/NHSLeadership/nightingale/wiki/Lists)
 * [Copy](https://github.com/NHSLeadership/nightingale/wiki/Copy)
-...
+* ...
 
 ## Component Patterns
 

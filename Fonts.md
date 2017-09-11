@@ -21,10 +21,10 @@ The web font Frutiger LT Pro can be downloaded at fonts.com
 
 
 ### Research on this pattern
-- [NHS Identity - Fonts](https://www.england.nhs.uk/nhsidentity/identity-guidelines/fonts/){:target="_blank"}
+- [NHS Identity - Fonts](https://www.england.nhs.uk/nhsidentity/identity-guidelines/fonts/)
 
 
 ### Related patterns
-- +Headings
-- +Paragraphs
-- +Links 
+- [Headings]
+- [Paragraphs]
+- [Links] 

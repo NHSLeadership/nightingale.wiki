@@ -15,7 +15,7 @@ The design system hierarchy:
 * Headings
 ...
 
-# # Component Patterns
+# Component Patterns
 
 * Buttons
 * Media

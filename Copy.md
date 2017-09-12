@@ -17,7 +17,8 @@
 
 
 ### Research on this pattern
-- 
+
+- https://readable.io
 
 ### Related patterns
 

@@ -35,6 +35,6 @@ There are a few versions of paragraphs to select from for the appropriate outcom
 
 ### Related patterns
 
-- [Headings]
-- [Links] 
-- [Lists] 
+- [[Headings]]
+- [[Links]] 
+- [[Lists]] 

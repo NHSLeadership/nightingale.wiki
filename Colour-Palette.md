@@ -6,7 +6,10 @@
 
 ### When to use this pattern
 
-- 
+- Text - NHS Black #000
+- Links - NHS Blue #005eb8
+- Backgrounds - NHS Grey #
+- ...
 
 
 ### How it works
@@ -18,7 +21,7 @@
 
 ### Research on this pattern
 
-- https://readable.io
+- [W3C colour recomendations](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)
 
 ### Related patterns
 

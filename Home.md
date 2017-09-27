@@ -28,36 +28,53 @@ Pattern Hierarchy:
 * [[Lists]]
 * [[Copy]]
 * [[Colour Palette]]
+* Layout
+* Loaders
+* Glyphs
+* Dividers
 * ...
 
 ## Component Patterns
 
 * Buttons
-* Media 
+* Media
+* Icons 
 * ...
 
 ## Module Patterns
 
 * Headers
 * Ribbons
+* Forms
+* Tables
+* Pagination
+* Data
+* Tabs
+* Comments
+* Cards (Panels/Sticky/Container style design)
+* Footers
+* Search Box
 * ...
 
 ## Page Patterns
 
 * Dashboard
-* Contact 
+* Contact
+* Application
+* Sitemap 
 * ...
 
 ## Flow Patterns
 
-* Applications
-* Programmes
+* Application
+* Programme
 * ...
 
 ## Platform Patterns
 
 * Moodle
-* Wordpress 
+* Wordpress
+* Creating Emails 
 * ...
 
 ## Misc.

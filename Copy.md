@@ -22,6 +22,6 @@
 
 ### Related patterns
 
-- Paragraphs 
-- Links 
-- Lists 
+- [[Paragraphs]] 
+- [[Links]] 
+- [[Lists]] 

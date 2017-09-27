@@ -12,7 +12,7 @@ If you would like to help contribute to the patterns please visit the Alpha plat
 
 ***
 
-The design system hierarchy:
+Pattern hierarchy:
 
 ### Elements > Components > Modules > Pages > Flows > Platforms
 

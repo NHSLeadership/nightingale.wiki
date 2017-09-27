@@ -1,4 +1,4 @@
-# Nightingale Design Pattern Library (ALPHA)
+# Nightingale Design Pattern Library (BETA)
 
 ***
 

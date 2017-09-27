@@ -3,7 +3,7 @@
 
 - Lists show the user an easier format to digest content either in bullet points or numbered steps. 
 
-<img width="612" alt="image" src="https://user-images.githubusercontent.com/23170050/30280662-3eb964c0-9708-11e7-9d1e-b55f8fe0462e.png">
+![screen shot 2017-09-27 at 15 20 27](https://user-images.githubusercontent.com/23170050/30918797-7c39b232-a397-11e7-9570-670793bf15ef.png)
 
 
 ### When to use this pattern

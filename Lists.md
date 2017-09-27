@@ -27,20 +27,16 @@ Sub - lists:
 ### How it works
 
 
-- Use Frutiger LT Pro Bold.
-- Use sentence case for headings.
-- Use headings consistently to create a clear hierarchy.
-- h1 defines the most important heading. h6 defines the least important heading.
-- Use #231F20 for all headings.
+- 
 
 
 
 ### Research on this pattern
-- [w3schools - Headings](https://www.w3schools.com/html/html_headings.asp)
+- [w3schools - Lists](https://www.w3schools.com/html/html_lists.asp)
 
 
 ### Related patterns
 
-- Headings
-- Paragraphs 
-- Links 
+- [[Headings]]
+- [[Paragraphs]] 
+- [[Links]] 

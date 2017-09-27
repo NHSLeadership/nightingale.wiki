@@ -28,11 +28,11 @@ Inline links:
 
 
 ### Research on this pattern
-- [w3schools - Headings](https://www.w3schools.com/html/html_headings.asp)
+- [w3schools - Links](https://www.w3schools.com/html/html_links.asp)
 
 
 ### Related patterns
 
-- Headings
-- Paragraphs  
-- Lists 
+- [[Headings]]
+- [[Paragraphs]]  
+- [[Lists]] 

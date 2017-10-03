@@ -20,6 +20,7 @@ Pattern Hierarchy:
 
 
 ## Element Patterns
+Elements are the essentials needed to create components, modules, pages and platforms.
 
 * [[Fonts]]
 * [[Headings]]
@@ -35,6 +36,7 @@ Pattern Hierarchy:
 * ...
 
 ## Component Patterns
+Components are built from combining a couple of elements.
 
 * Buttons
 * Media
@@ -42,6 +44,7 @@ Pattern Hierarchy:
 * ...
 
 ## Module Patterns
+Modules are built from combining two or more components.
 
 * Headers
 * Ribbons
@@ -57,6 +60,7 @@ Pattern Hierarchy:
 * ...
 
 ## Page Patterns
+Pages are built from combining elements, components and modules.
 
 * Dashboard
 * Contact
@@ -65,12 +69,14 @@ Pattern Hierarchy:
 * ...
 
 ## Flow Patterns
+Flows are built to create connections between pages for a seamless user journey.
 
 * Application
 * Programme
 * ...
 
 ## Platform Patterns
+Platforms are built from integrating page patterns.
 
 * Moodle
 * Wordpress

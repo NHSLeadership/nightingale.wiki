@@ -1,7 +1,8 @@
 [[< Pattern Library|Home]]
 ### Overview
 
-- Copy consists of the content written on topics and should be written in such a way that is the tone of voice of the academy.
+- Copy consists of the content written on topics within Nightingale.
+Copy should always be direct and to the point to create useful information to the user
 
 
 ### When to use this pattern

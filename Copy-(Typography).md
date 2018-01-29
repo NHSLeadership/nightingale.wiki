@@ -1,7 +1,11 @@
 [[< Pattern Library|Home]]
 ### Overview
 
-- Copy consists of the content written on topics within Nightingale. All copy tone should be direct and to the point to create useful & direct information for users. Copy should always be formatted with Fruitger Web Fonts 55 Roman, 56 Italic and 65 Bold.
+- Copy consists of the content written on topics within Nightingale. All copy tone should be direct and to the point to create useful & direct information for users. 
+
+### Font
+
+Copy should always be formatted with Fruitger Web Fonts 55 Roman, 56 Italic and 65 Bold.
 
 
 ### When to use this pattern

@@ -22,17 +22,27 @@ Pattern Hierarchy:
 ## Element Patterns
 Elements are the essentials needed to create components, modules, pages and platforms.
 
+* [[Copy]]
+* Dividers
+* Glyphs
+* [[Colour Palette]]
+* Icons
+* Logos
+* Buttons
+* Fields
+* Grids
+* Cards
+
+
 * [[Fonts]]
 * [[Headings]]
 * [[Paragraphs]]
 * [[Links]]
 * [[Lists]]
-* [[Copy]]
-* [[Colour Palette]]
 * Layout
 * Loaders
-* Glyphs
-* Dividers
+
+
 * ...
 
 ## Component Patterns

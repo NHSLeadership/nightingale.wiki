@@ -4,7 +4,7 @@
 
 This collection is maintained by the [NHS Leadership Academy Digital team](mailto:digital@leadershipacademy.nhs.uk).
 
-Nightingale Design Pattern library is a collection of documentation to guide you through use of Nightingale as a design framework system.
+Nightingale Design Pattern library is a collection of documentation to guide you through the use of Nightingale as a design framework system.
 
 If you would like to help contribute to the patterns please visit the Alpha platform where you can interact with suggestions comments advice etc:
 

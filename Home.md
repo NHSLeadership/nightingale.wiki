@@ -24,18 +24,6 @@ Elements are the essentials needed to create components, modules, pages and plat
 
 
 
-
-* [[Fonts]]
-* [[Headings]]
-* [[Paragraphs]]
-* [[Links]]
-* [[Lists]]
-* Layout
-* Loaders
-
-
-* ...
-
 ## Component Patterns
 Components are built from combining a couple of elements.
 

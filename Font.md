@@ -15,14 +15,12 @@ Only in exceptional circumstances can sans serif defaults be used.
 
 ### How it works
 
-
 - 
 
 
 
 ### Research on this pattern
 
-- [W3C colour recomendations](https://www.w3.org/TR/UNDERSTANDING-WCAG20/visual-audio-contrast-contrast.html)
 - [NHS Identity - Colours](https://www.england.nhs.uk/nhsidentity/identity-guidelines/colours/)
 
 ### Related patterns

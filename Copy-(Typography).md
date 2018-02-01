@@ -5,6 +5,6 @@ Copy consists of the content written on topics within Nightingale. All copy tone
 
 - [[Font]] 
 - [[Body]] 
-- [[Heading]]
+- [[Headings]]
 - [[Forms]] 
 - [[Extra]] 

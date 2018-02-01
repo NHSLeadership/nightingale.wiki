@@ -17,7 +17,7 @@ Pattern Hierarchy:
 ### Elements > Components > Modules > Pages > Flows > Platforms
 
 #### Elements
-Elements - are the singular basic forms to start a design build.
+Elements are the singular basic forms to start a design build.
 
 #### Components
 Components are created from from combining elements.

@@ -50,10 +50,6 @@ Elements are the essentials needed to create components, modules, pages and plat
 * Fields
 * Grids
 * Cards
-* [[Lists]]
-* Layout
-* Loaders
-* ...
 
 ## Component Patterns
 Components are built from combining a couple of elements.

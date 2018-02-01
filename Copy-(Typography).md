@@ -3,7 +3,7 @@
 
 Copy consists of the content written on topics within Nightingale. All copy tone should be direct and to the point to create useful & direct information for users. 
 
-### Using the pattern
+### Using the pattern/s
 
 #### Font
 

@@ -50,7 +50,6 @@ Elements are the essentials needed to create components, modules, pages and plat
 * Fields
 * Grids
 * Cards
-* [[Paragraphs]]
 * [[Links]]
 * [[Lists]]
 * Layout

@@ -16,15 +16,20 @@ Pattern Hierarchy:
 
 ### Elements > Components > Modules > Pages > Flows > Platforms
 
+#### Elements
 Elements - are the singular basic forms to start a design build.
 
-Components - are created from from combining elements.
+#### Components
+Components are created from from combining elements.
 
-Modules - are created from combining components and can also include multiple elements.
+#### Modules
+Modules are created from combining components and can also include multiple elements.
 
-Pages - combine elements, components and modules to create a singular page.
+#### Pages
+Pages combine elements, components and modules to create a singular page.
 
-Flows - are how multiple pages connect and create a user journey through service.
+#### Flows
+Flows are how multiple pages connect and create a user journey through service.
 
 #### Platforms
 Platforms are Moodle and Wordpress or other third party software that can implement Nightingale or have Nightingale implemented on.

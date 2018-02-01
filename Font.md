@@ -1,5 +1,3 @@
-[[< Pattern Library|Home]]
-
 [[< Copy|Copy (Typography)]]
 
 ### Overview

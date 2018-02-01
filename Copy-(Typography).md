@@ -7,7 +7,8 @@ Copy consists of the content written on topics within Nightingale. All copy tone
 
 #### Font
 
-- Copy should always be formatted with Fruitger Web Fonts 55 Roman, 56 Italic and 65 Bold.
+- Copy should always be formatted with Frutiger Web Fonts 55 Roman, 56 Italic and 65 Bold and unless stated should always be left aligned in #231F20.
+Only in exceptional circumstances can sans serif defaults be used.
 
 #### Heading
 

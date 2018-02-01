@@ -19,16 +19,21 @@ Style should be set as Frutiger 55 Roman 18px #231F20 (line height 22px)
 
 ### How it works
 
-- 
+- For almost all situations default to default body copy.
+- Use supporting body copy paragraph for content such as T&Cs and alerts that don't draw attention from prime default content.
+- Use Leading body copy only on the first paragraph after a Heading.
+
 
 
 
 ### Research on this pattern
 
-- [NHS Identity - Fonts](https://www.england.nhs.uk/nhsidentity/identity-guidelines/fonts/)
+- 
 
 ### Related patterns
 
-- 
+- Headings
+- Forms
+-
 
 ### Other

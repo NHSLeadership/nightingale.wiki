@@ -2,15 +2,16 @@
 
 ### Overview
 
-Body copy consists of the following categories.
-
-
+Body copy is the prime content for users to read created in paragraphs. Default, Leading, Quote and Supporting are all forms of body copy.
 
 ### Use of this pattern
 
-- Default 
+- Default body copy
+
 Default copy is the style that should be used in all instances when not accentuating the copy.
 Style should be set as Frutiger 55 Roman 18px #231F20 (line height 22px)
+
+
 Leading
 Leading copy is the style that should only be used when accentuating the leading paragraph to default copy, and can only be used once at the beginning of and per article.
 Style should be set as Frutiger 55 Roman 24px #231F20 (line height 29px)

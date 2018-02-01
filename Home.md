@@ -26,7 +26,7 @@ Pages - combine elements, components and modules to create a singular page.
 
 Flows - are how multiple pages connect and create a user journey through service.
 
-Platforms - Moodle and Wordpress or other third party software that can implement Nightingale or have Nightingale implemented on.
+####Platforms - are Moodle and Wordpress or other third party software that can implement Nightingale or have Nightingale implemented on.
 
 ***
 

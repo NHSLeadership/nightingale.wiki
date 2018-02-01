@@ -21,7 +21,7 @@ Only in exceptional circumstances can sans serif defaults be used.
 
 ### Research on this pattern
 
-- [NHS Identity - Colours](https://www.england.nhs.uk/nhsidentity/identity-guidelines/colours/)
+- [NHS Identity - Fonts](https://www.england.nhs.uk/nhsidentity/identity-guidelines/fonts/)
 
 ### Related patterns
 

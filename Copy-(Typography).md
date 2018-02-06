@@ -8,4 +8,4 @@ Copy consists of the content written on topics within Nightingale. All copy tone
 - [[Headings]]
 - [[Forms]] 
 - [[Links]] 
-- [[List]]
+- [[Lists]]

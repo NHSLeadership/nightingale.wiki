@@ -3,7 +3,7 @@
 
 Button elements are the shape of the buttons without the text/copy.
 
-- [[IconButton]] 
+- [[Icon Button]] 
 - [[PlayButton]] 
 - [[PrimaryButton]]
 - [[SecondaryButton]] 

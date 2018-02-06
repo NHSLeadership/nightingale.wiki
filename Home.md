@@ -62,7 +62,6 @@ Components are built from combining a couple of elements.
 * [[CompPagination]]
 * [[CompRibbons]]
 * [[CompThreads]]
-
 * ...
 
 ## Module Patterns

@@ -54,9 +54,15 @@ Elements are the essentials needed to create components, modules, pages and plat
 ## Component Patterns
 Components are built from combining a couple of elements.
 
-* [[Buttons]]
+* [[CompButtons]]
+* [[CompCards]]
+* [[CompCopy]]
+* [[CompFields]]
 * [[Media]]
-* [[Icons]]
+* [[Pagination]]
+* [[Ribbons]]
+* [[Threads]]
+
 * ...
 
 ## Module Patterns
@@ -64,7 +70,6 @@ Modules are built from combining two or more components.
 
 * [[Headers]]
 * [[Ribbons]]
-* [[Forms]]
 * [[Tables]]
 * [[Pagination]]
 * [[Data]]
@@ -73,6 +78,7 @@ Modules are built from combining two or more components.
 * [[Cards (Panels/Sticky/Container style design)]]
 * [[Footers]]
 * [[Search Box]]
+* [[Forms]]
 * ...
 
 ## Page Patterns

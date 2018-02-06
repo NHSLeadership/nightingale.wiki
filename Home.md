@@ -41,7 +41,7 @@ Platforms are Moodle and Wordpress or other third party software that can implem
 Elements are the essentials needed to create components, modules, pages and platforms.
 
 * [[Copy (Typography)]]
-* Dividers
+* [[Dividers]]
 * Glyphs
 * [[Colour Palette]]
 * Icons

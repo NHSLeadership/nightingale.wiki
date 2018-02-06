@@ -42,61 +42,61 @@ Elements are the essentials needed to create components, modules, pages and plat
 
 * [[Copy (Typography)]]
 * [[Dividers]]
-* Glyphs
+* [[Glyphs]]
 * [[Colour Palette]]
-* Icons
-* Logos
-* Buttons
-* Fields
-* Grids
-* Cards
+* [[Icons]]
+* [[Logos]]
+* [[Buttons]]
+* [[Fields]]
+* [[Grids]]
+* [[Cards]]
 
 ## Component Patterns
 Components are built from combining a couple of elements.
 
-* Buttons
-* Media
-* Icons 
+* [[Buttons]]
+* [[Media]]
+* [[Icons]]
 * ...
 
 ## Module Patterns
 Modules are built from combining two or more components.
 
-* Headers
-* Ribbons
-* Forms
-* Tables
-* Pagination
-* Data
-* Tabs
-* Comments
-* Cards (Panels/Sticky/Container style design)
-* Footers
-* Search Box
+* [[Headers]]
+* [[Ribbons]]
+* [[Forms]]
+* [[Tables]]
+* [[Pagination]]
+* [[Data]]
+* [[Tabs]]
+* [[Comments]]
+* [[Cards (Panels/Sticky/Container style design)]]
+* [[Footers]]
+* [[Search Box]]
 * ...
 
 ## Page Patterns
 Pages are built from combining elements, components and modules.
 
-* Dashboard
-* Contact
-* Application
-* Sitemap 
+* [[Dashboard]]
+* [[Contact]]
+* [[Application]]
+* [[Sitemap]] 
 * ...
 
 ## Flow Patterns
 Flows are built to create connections between pages for a seamless user journey.
 
-* Application
-* Programme
+* [[Application]]
+* [[Programme]]
 * ...
 
 ## Platform Patterns
 Platforms are built from integrating page patterns.
 
-* Moodle
-* Wordpress
-* Creating Emails 
+* [[Moodle]]
+* [[Wordpress]]
+* [[Creating Emails]] 
 * ...
 
 ## Misc.

@@ -4,8 +4,8 @@
 Button elements are the shape of the buttons without the text/copy.
 
 - [[Icon Button]] 
-- [[PlayButton]] 
-- [[PrimaryButton]]
-- [[SecondaryButton]] 
-- [[SubmitButton]] 
-- [[UploadButton]]
+- [[Play Button]] 
+- [[Primary Button]]
+- [[Secondary Button]] 
+- [[Submit Button]] 
+- [[Upload Button]]

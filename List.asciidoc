@@ -12,7 +12,7 @@ List copy styles are defined by the body copy they are nested in. Lists show the
 
 - List items start with a Uppercase letter and always finish with a full stop period at the end.
 - Use numbered steps instead of bullet points to guide a user through a process.
-- Sub-items can be created with numbers and bullets and need an indent of 2 spaces. 
+- Sub-items can be created with numbers and bullets and need an indent of 2 spaces.
 - Sub bullets use hollow bullets for differentiation and sub numbered lists use lowercase letters.
 
 ### Research on this pattern

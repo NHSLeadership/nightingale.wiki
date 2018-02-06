@@ -58,10 +58,10 @@ Components are built from combining a couple of elements.
 * [[CompCards]]
 * [[CompCopy]]
 * [[CompFields]]
-* [[Media]]
-* [[Pagination]]
-* [[Ribbons]]
-* [[Threads]]
+* [[CompMedia]]
+* [[CompPagination]]
+* [[CompRibbons]]
+* [[CompThreads]]
 
 * ...
 

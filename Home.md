@@ -40,28 +40,28 @@ Platforms are Moodle and Wordpress or other third party software that can implem
 ## Element Patterns
 Elements are the essentials needed to create components, modules, pages and platforms.
 
-* [[Copy (Typography)]]
-* [[Dividers]]
-* [[Glyphs]]
-* [[Colour Palette]]
-* [[Icons]]
-* [[Logos]]
-* [[Buttons]]
-* [[Fields]]
-* [[Grids]]
-* [[Cards]]
+* [[(e)Copy (Typography)]]
+* [[(e)Dividers]]
+* [[(e)Glyphs]]
+* [[(e)Colour Palette]]
+* [[(e)Icons]]
+* [[(e)Logos]]
+* [[(e)Buttons]]
+* [[(e)Fields]]
+* [[(e)Grids]]
+* [[(e)Cards]]
 
 ## Component Patterns
 Components are built from combining a couple of elements.
 
-* [[CompButtons]]
-* [[CompCards]]
-* [[CompCopy]]
-* [[CompFields]]
-* [[CompMedia]]
-* [[CompPagination]]
-* [[CompRibbons]]
-* [[CompThreads]]
+* [[(c)Buttons]]
+* [[(c)Cards]]
+* [[(c)Copy]]
+* [[(c)Fields]]
+* [[(c)Media]]
+* [[(c)Pagination]]
+* [[(c)Ribbons]]
+* [[(c)Threads]]
 * ...
 
 ## Module Patterns

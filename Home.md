@@ -67,16 +67,16 @@ Components are built from combining a couple of elements.
 ## Module Patterns
 Modules are built from combining two or more components.
 
-* [[Headers]]
-* [[Ribbons]]
-* [[Tables]]
-* [[Pagination]]
-* [[Data]]
-* [[Tabs]]
-* [[Comments]]
-* [[Cards (Panels/Sticky/Container style design)]]
-* [[Footers]]
-* [[Search Box]]
+* [[(m)Cards]]
+* [[(m)Comments]]
+* [[(m)Footers]]
+* [[(m)Fields/Forms]]
+* [[(m)Headers]]
+* [[(m)Media]]
+* [[(m)Search Field]]
+* [[(m)Story Cards]]
+* [[(m)Tables]]
+* [[(m)Threads]]
 * [[Forms]]
 * ...
 

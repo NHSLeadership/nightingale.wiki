@@ -1,4 +1,4 @@
-[[< Copy|Copy (Typography)]]
+[[< Copy|(e)Copy (Typography)]]
 
 ### Overview
 

@@ -11,7 +11,7 @@ Media placeholders are set to a fixed 16:9 ratio and used to place a piece of im
 
 ### How it works
 
-- Media Placeholders are temporarily defaulted to no image until 
+- Media Placeholders are temporarily defaulted to no image until an image has been inserted.
 
 
 ### Research on this pattern

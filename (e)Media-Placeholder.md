@@ -2,7 +2,7 @@
 
 ### Overview
 
-Images placeholders are set to a fixed 16:9 ratio and used to place a piece of imagery or motion content to support articles.
+Media placeholders are set to a fixed 16:9 ratio and used to place a piece of imagery or motion content to support articles.
 
 
 ### Use of this pattern
@@ -11,7 +11,7 @@ Images placeholders are set to a fixed 16:9 ratio and used to place a piece of i
 
 ### How it works
 
-- media Placeholders are 
+- Media Placeholders are temporarily defaulted to no image until 
 
 
 ### Research on this pattern

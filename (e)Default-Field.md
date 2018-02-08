@@ -2,7 +2,7 @@
 
 ### Overview
 
-Element fields are the foundation of a form field with no inside indiction copy or title copy.
+Element default fields are the foundation of a form field with no inside indiction copy or title copy.
 
 ### Use of this pattern
 

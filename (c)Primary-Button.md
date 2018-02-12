@@ -21,6 +21,10 @@ Buttons communicate the action that will occur when the user taps/clicks them.
 - Do NOT use disabled state buttons, unless there’s a good reason to. 
   - i.e. User needs to answer prior information or bookings are no longer available.
     (you may user an error link to explain why the button is disabled)
+- Buttons must describe the action they perform
+- Make sure the button text clearly describes the action that the button performs (not the action performed on the page the button takes you to). So for example, on the screen before a payment screen use 'Proceed to payment', not 'Pay now'.
+- If the action of the button changes, then change the text of the button to match the action
+- If the action of the button is simply to continue to the next page, it's fine to use 'continue' repeatedly. If the action changes, then change the text to match it. For example: 'Find address', 'Proceed to payment', 'Review your answers'. (Better to describe what user is continuing i.e. ‘Continue form’).
 
 
 ### Research on this pattern

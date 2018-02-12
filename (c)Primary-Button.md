@@ -29,7 +29,9 @@ Buttons communicate the action that will occur when the user taps/clicks them.
 
 ### Research on this pattern
 
-- 
+- https://govuk-elements.herokuapp.com/buttons/
+- https://paper.dropbox.com/doc/Navigation-buttons-continue-next-previous-ghLqL5a9Ostxxb3rvBhyO
+- https://material.io/guidelines/components/buttons.html
 
 ### Related patterns
 

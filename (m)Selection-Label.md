@@ -2,13 +2,14 @@
 
 ### Overview
 
-Selective labels are made up of a default field and an H4 heading (Label).
+Selective labels are made up of a select field and an H4 heading (Label).
 
 ### Use of this pattern
 
 - This label can be used for optional or required information but will either need the required asterisk or 'optional' on their labels.
 - You can emphasis the content that may be needed with the default lightly greyed and italic copy.
 - If you do ask for optional information, mark the labels of optional fields with ‘(optional)’.
+- If the label is priority it should indicate that required information is needed from the user with an asterisk.
 - All form fields should be given labels.
 - Labels should be aligned above their fields.
 - Label text should be short, direct and in sentence case.

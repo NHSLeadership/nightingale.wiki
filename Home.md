@@ -77,7 +77,7 @@ Modules are built from combining two or more components.
 * [[(m)Story Cards]]
 * [[(m)Tables]]
 * [[(m)Threads]]
-* [[Forms]]
+* [[(m)Tabs]]
 * ...
 
 ## Page Patterns

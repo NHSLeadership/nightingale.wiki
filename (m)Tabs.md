@@ -24,7 +24,7 @@ Tabs let users navigate between related content sections, and show which one is 
 - Don’t disable tabs. Disabling elements is normally confusing for users. If there is no content for a tab, remove the tab.
 - Make sure tabs are accessible to users of assistive technology.
 - Tabs on a Desktop/tablet should use text to indicate to the user of the content of the tab selection.
-- Mobile tabs may re-place text with icons specific to the alternative of the text. (possibly change tabs to accordion style instead) 
+- Mobile tabs may re-place text with icons specific to the alternative of the text. (possibly change tabs to accordion style instead (v2)) 
 - Aa combination of a maximum of 6 tabs can be created on one module.
 
 ### Research on this pattern

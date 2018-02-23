@@ -11,3 +11,8 @@ Field form modules are complete sections of what could create a form in its enti
 - [[(m)Date Label]]
 - [[(m)Checkbox Label]]
 - [[(m)Error Label]]
+
+### Research on these patterns
+
+- https://paper.dropbox.com/doc/Form-filling-behaviour-8J1DylTg5dpwVIuiTP9jo
+- 

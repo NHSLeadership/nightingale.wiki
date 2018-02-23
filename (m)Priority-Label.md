@@ -2,7 +2,7 @@
 
 ### Overview
 
-Priority labels are made up of a default field and an H4 heading (Label) with an asterisk.
+Priority labels are made up of a default field and an H4 heading (Label) with an asterisk that allow users to enter free text into a form.
 
 ### Use of this pattern
 

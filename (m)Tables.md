@@ -2,7 +2,7 @@
 
 ### Overview
 
-Tables are information that is sectioned simply to illustrate easily to a user.
+Tables are sets of information that are sectioned to compare easily to a user.
 
 ### Use of this pattern
 

@@ -24,7 +24,8 @@ Priority labels are made up of a default field and an H4 heading (Label) with an
 
 ### Research on this pattern
 
-- 
+- https://paper.dropbox.com/doc/Text-boxes-8NLlgz9tjR8OzTz2N9wE3
+- https://paper.dropbox.com/doc/Required-and-optional-fields-gmHL1zCOzH1KTnbuFmOUy
 
 ### Related patterns
 

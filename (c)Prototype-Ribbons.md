@@ -23,6 +23,8 @@ A prototype ribbon indicates to the user what stage the site or page is at in te
 
 ### Related patterns
 
--
+- [[(c)Cookie Ribbons]] 
+- [[(c)Partnership Ribbons]]
+- [[(c)Breadcrumb Ribbons]]
 
 ### Other

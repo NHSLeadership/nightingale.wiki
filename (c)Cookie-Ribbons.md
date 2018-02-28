@@ -22,6 +22,8 @@ A cookie ribbon explains to the user how the site uses their data and always sit
 
 ### Related patterns
 
-- 
+- [[(c)Prototype Ribbons]] 
+- [[(c)Partnership Ribbons]]
+- [[(c)Breadcrumb Ribbons]]
 
 ### Other

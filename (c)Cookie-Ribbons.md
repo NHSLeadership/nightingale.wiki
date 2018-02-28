@@ -11,6 +11,7 @@ A cookie ribbon explains to the user how the site uses their data and always sit
 
 ### How it works
 
+- A cookie ribbon always sits at the top of a site page above the header always.
 - Use cookie ribbon set text 'By deault this site uses cookies to collect information and improve. To control cookies, you can adjust your browser settings.' with appropriate links.
 - The ribbon should have two links placed in the copy.
 - One link will direct the user to an a cookie policy explaining the use and what that means for the user.

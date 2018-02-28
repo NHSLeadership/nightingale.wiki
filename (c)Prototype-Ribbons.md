@@ -20,6 +20,7 @@ A prototype ribbon indicates to the user what stage the site or page is at in te
 ### Research on this pattern
 
 - https://govuk-elements.herokuapp.com/alpha-beta-banners/
+- https://paper.dropbox.com/doc/Alpha-and-beta-banners-yhMGdJd3rigZpuSEHR1k0
 
 ### Related patterns
 

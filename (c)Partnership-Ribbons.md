@@ -13,7 +13,8 @@ A partnership ribbon showcases all partnerships either with the whole site or wi
 
 ### How it works
 
-- 
+- The partnership ribbon will default to one line and partners will trail off. 
+- If there are more partners than the one line accompanies for then the user can expand the list by clicking or tapping on the ribbon.
 
 ### Research on this pattern
 

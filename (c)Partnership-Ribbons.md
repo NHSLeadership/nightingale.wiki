@@ -21,6 +21,8 @@ A partnership ribbon showcases all partnerships either with the whole site or wi
 
 ### Related patterns
 
--
+- [[(c)Cookie Ribbons]] 
+- [[(c)Prototype Ribbons]] 
+- [[(c)Breadcrumb Ribbons]]
 
 ### Other

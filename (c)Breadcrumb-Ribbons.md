@@ -20,6 +20,8 @@ A breadcrumb ribbon informs the user of where they are on the site and how they 
 
 ### Related patterns
 
--
+- [[(c)Cookie Ribbons]] 
+- [[(c)Prototype Ribbons]] 
+- [[(c)Partnership Ribbons]]
 
 ### Other

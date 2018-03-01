@@ -24,8 +24,8 @@ Only in exceptional circumstances can a fall back of sans serif defaults be used
 
 ### Related patterns
 
-- Body 
-- Headings
-- Forms
+- [[(e)Body]] 
+- [[(e)Headings]]
+- [[(e)Forms]] 
 
 ### Other

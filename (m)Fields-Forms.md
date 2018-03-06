@@ -15,4 +15,4 @@ Field form modules are complete sections of what could create a form in its enti
 ### Research on these patterns
 
 - https://paper.dropbox.com/doc/Form-filling-behaviour-8J1DylTg5dpwVIuiTP9jo
-- 
+- https://paper.dropbox.com/doc/Required-and-optional-fields-gmHL1zCOzH1KTnbuFmOUy

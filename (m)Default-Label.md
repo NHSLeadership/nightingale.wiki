@@ -2,12 +2,12 @@
 
 ### Overview
 
-Priority labels are made up of a default field and an H4 heading (Label) with an asterisk that allow users to enter free text into a form.
+Default labels are made up of a default field and an H4 heading (Label) that allow users to enter free text into a form.
 
 ### Use of this pattern
 
-- This label should be used as an indication that required information is needed from the user.
-- You can emphasis the content needed with the default lightly greyed and italic copy.
+- This label should be used as a default indication that required information is needed from the user.
+- You may emphasis the content needed with the default lightly greyed and italic copy.
 - Only ask for the information you absolutely need.
 - All form fields should be given labels.
 - Labels should be aligned above their fields.

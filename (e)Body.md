@@ -6,8 +6,8 @@ Body copy is the prime content for users to read created in paragraphs. Default,
 
 ### Use of this pattern
 
-- Default body copy is the style that should be used in all instances when not accentuating the copy content.
-Style should be set as Frutiger 55 Roman 18px #231F20 (line height 26px)
+- **Default body copy** is the style that should be used in all instances when not accentuating the copy content.
+Style should be set as **Frutiger 55 Roman 18px #231F20 (line height 26px)**
 
 - **Leading body copy** is the style that should only be used when accentuating the leading paragraph to default copy content, and can only be used once at the beginning of and per article. Style should be set as **Frutiger 55 Roman 24px #231F20 (line height 32px)**
 

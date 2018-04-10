@@ -33,8 +33,8 @@ Headings consist of h1 - h6, and should always use sentence case. Use headings c
 
 ### Related patterns
 
-- Body
-- Forms
-- Quotes
+- [[(e)Body]] 
+- [[(e)Forms]]
+- [[(e)Quotes]] 
 
 ### Other

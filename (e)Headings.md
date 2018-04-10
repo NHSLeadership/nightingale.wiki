@@ -34,6 +34,6 @@ Headings consist of h1 - h6, and should always use sentence case. Use headings c
 
 - [[(e)Body]] 
 - [[(e)Forms]]
-- [[(e)Quotes]] 
+- [[(e)Links]] 
 
 ### Other

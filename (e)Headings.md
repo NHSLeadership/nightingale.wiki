@@ -27,7 +27,9 @@ Headings consist of h1 - h6, and should always use sentence case. Use headings c
 
 ### Research on this pattern
 
-- 
+- http://govuk-elements.herokuapp.com/typography/#typography-headings
+- http://govuk-elements.herokuapp.com/typography/example-typography/
+-
 
 ### Related patterns
 

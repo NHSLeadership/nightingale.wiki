@@ -28,7 +28,8 @@ Style should be set as **Frutiger 55 Roman 18px #231F20 (line height 26px)**
 
 ### Research on this pattern
 
-- 
+- http://govuk-elements.herokuapp.com/typography/#typography-headings
+- http://govuk-elements.herokuapp.com/typography/example-typography/
 
 ### Related patterns
 

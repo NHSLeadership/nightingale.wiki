@@ -17,7 +17,8 @@ List copy styles are defined by the body copy they are nested in. Lists show the
 
 ### Research on this pattern
 
-- 
+- http://govuk-elements.herokuapp.com/typography/#typography-headings
+- http://govuk-elements.herokuapp.com/typography/example-typography/
 
 ### Related patterns
 

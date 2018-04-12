@@ -6,11 +6,11 @@ Form copy consists of the Error body copy and Form field copy.
 
 ### Use of this pattern
 
-- Error body copy message copy is the style that should only be used when there is an error that needs addressing with copy. Style should be set as Frutiger 55 Roman 14px #DA291C (line height 17px)
+- **Error body copy** message copy is the style that should only be used when there is an error that needs addressing with copy. Style should be set as **Frutiger 55 Roman 14px #DA291C (line height 17px)**
 
-- Form field default copy is the style that should only be used when placed inside of a field input box to illustrate and highlight that users can input. Style should be set as Frutiger 56 Italic 14px #768692 (line height 17px)
+- **Form field default copy** is the style that should only be used when placed inside of a field input box to illustrate and highlight that users can input. Style should be set as **Frutiger 56 Italic 14px #768692 (line height 17px)**
 
-- Form field option copy is the style that should only be used when placed inside of a field select box to illustrate and highlight that users can select an option. Style should be set as Frutiger 55 Roman 14px #768692 (line height 17px) 
+- **Form field option copy** is the style that should only be used when placed inside of a field select box to illustrate and highlight that users can select an option. Style should be set as **Frutiger 55 Roman 14px #768692 (line height 17px)** 
 
 ### How it works
 

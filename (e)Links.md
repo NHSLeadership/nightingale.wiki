@@ -26,7 +26,8 @@ Links copy is the style that should be used in all instances when creating a hyp
 
 ### Research on this pattern
 
-- 
+- http://govuk-elements.herokuapp.com/typography/#typography-headings
+- http://govuk-elements.herokuapp.com/typography/example-typography/
 
 ### Related patterns
 

@@ -22,8 +22,8 @@ List copy styles are defined by the body copy they are nested in. Lists show the
 
 ### Related patterns
 
-- Headings
-- Body
-- Quotes
+- [[(e)Font]]  
+- [[(e)Headings]]
+- [[(e)links]] 
 
 ### Other

@@ -31,8 +31,8 @@ Links copy is the style that should be used in all instances when creating a hyp
 
 ### Related patterns
 
-- Headings
-- Body
-- Quotes
+- [[(e)Headings]]  
+- [[(e)Body]]
+- [[(e)Forms]] 
 
 ### Other

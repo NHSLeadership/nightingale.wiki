@@ -23,8 +23,8 @@ Form copy consists of the Error body copy and Form field copy.
 
 ### Related patterns
 
-- Headings
-- Body
-- Quotes
+- [[(e)Headings]] 
+- [[(e)Body]]
+- [[(e)Links]] 
 
 ### Other

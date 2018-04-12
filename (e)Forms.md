@@ -19,7 +19,8 @@ Form copy consists of the Error body copy and Form field copy.
 
 ### Research on this pattern
 
-- 
+- http://govuk-elements.herokuapp.com/typography/#typography-headings
+- http://govuk-elements.herokuapp.com/typography/example-typography/
 
 ### Related patterns
 

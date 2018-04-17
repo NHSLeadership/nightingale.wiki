@@ -19,6 +19,8 @@ Element upload button has been created to indicate to users that they can click/
 
 ### Related patterns
 
-- [[(c)Buttons]]
+- [[(e)Submit Button]]
+- [[(e)Primary Button]]
+- [[(e)Secondary Button]]
 
 ### Other

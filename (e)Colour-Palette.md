@@ -18,7 +18,8 @@ The colour palette is limited to a 23 pool taken from NHS identity branded palet
 
 ### Related patterns
 
-- 
--
+- [[(e)Icons]]
+- [[(e)Logos]]
+- [[(e)Dividers]]
 
 ### Other

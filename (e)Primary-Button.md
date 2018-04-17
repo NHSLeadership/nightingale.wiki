@@ -18,6 +18,8 @@ Element primary buttons are the foundation of the button i.e. the shape without 
 
 ### Related patterns
 
-- [[(c)Buttons]]
+- [[(e)Secondary Button]]
+- [[(e)Icon Button]]
+- [[(e)Play Button]]
 
 ### Other

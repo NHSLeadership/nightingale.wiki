@@ -20,6 +20,8 @@ Element icon buttons are the foundation of the button i.e. the shape without the
 
 ### Related patterns
 
-- [[(c)Buttons]]
+- [[(e)Play Button]]
+- [[(e)Primary Button]]
+- [[(e)Secondary Button]]
 
 ### Other

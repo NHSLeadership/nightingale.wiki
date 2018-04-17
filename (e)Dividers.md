@@ -24,5 +24,6 @@ Dividers have been created to help to aesthetically separate information to help
 
 - [[(e)Glyphs]]
 - [[(e)Font]]
+- [[(e)Icons]]
 
 ### Other

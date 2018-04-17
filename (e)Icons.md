@@ -22,7 +22,8 @@ Icons indicate to users without the need of text in the first instance.
 
 ### Related patterns
 
-- 
--
+- [[(e)Glyphs]]
+- [[(e)Colour Palette]]
+- [[(e)Dividers]]
 
 ### Other

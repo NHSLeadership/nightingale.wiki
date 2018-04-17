@@ -19,7 +19,8 @@ Logos are fixed designs for programmes as well as the generic NHS logo that can 
 
 ### Related patterns
 
-- 
--
+- [[(e)Icons]]
+- [[(e)Glyphs]] 
+- [[(e)Colour Palette]]
 
 ### Other

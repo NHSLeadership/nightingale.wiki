@@ -18,6 +18,8 @@ Element Play button is the button in its entirety to call to action a motion of 
 
 ### Related patterns
 
-- [[(c)Buttons]]
+- [[(e)Icon Button]]
+- [[(e)Primary Button]]
+- [[(e)Secondary Button]]
 
 ### Other

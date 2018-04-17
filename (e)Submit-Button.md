@@ -18,6 +18,8 @@ Element submit buttons are the foundation of the button i.e. the shape without t
 
 ### Related patterns
 
-- [[(c)Buttons]]
+- [[(e)Primary Button]]
+- [[(e)Secondary Button]]
+- [[(e)Submit Button]]
 
 ### Other

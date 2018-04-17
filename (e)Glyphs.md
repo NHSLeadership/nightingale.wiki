@@ -18,7 +18,7 @@ Glyphs are the set of typographical symbols used to support Nightingale.
 
 ### Related patterns
 
-- 
+- [[(e)Dividers]]
 -
 
 ### Other

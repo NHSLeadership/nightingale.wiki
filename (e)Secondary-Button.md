@@ -18,6 +18,8 @@ Element secondary buttons are the foundation of the button i.e. the shape withou
 
 ### Related patterns
 
-- [[(c)Buttons]]
+- [[(e)Primary Button]]
+- [[(e)Submit Button]]
+- [[(e)Upload Button]]
 
 ### Other

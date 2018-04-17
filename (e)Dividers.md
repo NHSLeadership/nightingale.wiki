@@ -22,7 +22,7 @@ Dividers have been created to help to aesthetically separate information to help
 
 ### Related patterns
 
-- 
--
+- [[(e)Glyphs]]
+- [[(e)Font]]
 
 ### Other

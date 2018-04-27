@@ -92,6 +92,7 @@ Pages are built from combining elements, components and modules.
 ## Flow Patterns
 Flows are built to create connections between pages for a seamless user journey.
 
+* [[(f)Application Forms]]
 * [[Application]]
 * [[Programme]]
 * ...

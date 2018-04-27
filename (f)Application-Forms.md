@@ -14,7 +14,7 @@
 
 ### Research on this pattern
 
-- ...
+- https://www.gov.uk/service-manual/design/form-structure
 
 ### Related patterns
 

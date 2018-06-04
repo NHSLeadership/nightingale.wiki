@@ -1,4 +1,4 @@
-[[< Application Forms|(p)Application Forms (Typography)]]
+[[< Application Forms|(p)Application Forms]]
 
 ### Overview
 

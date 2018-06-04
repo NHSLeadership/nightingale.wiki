@@ -83,6 +83,7 @@ Modules are built from combining two or more components.
 ## Page Patterns
 Pages are built from combining elements, components and modules.
 
+* [[(p) Application Forms]]
 * [[Dashboard]]
 * [[Contact]]
 * [[Application]]

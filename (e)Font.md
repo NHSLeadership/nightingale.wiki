@@ -15,7 +15,7 @@ Only in exceptional circumstances can a fall back of sans serif defaults be used
 
 ### How it works
 
-- The web font Frutiger LT Pro can be downloaded at fonts.com
+- The web font Frutiger LT Pro can be downloaded at [fonts.com](https://www.fonts.com/font/linotype/frutiger)
 
 
 ### Research on this pattern

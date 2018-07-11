@@ -9,3 +9,6 @@ Copy consists of the content written on topics within Nightingale. All copy tone
 - [[(e)Forms]] 
 - [[(e)Links]] 
 - [[(e)Lists]]
+
+### Research
+https://designnotes.blog.gov.uk/2018/02/19/developing-new-typography-and-spacing-for-gov-uk-frontend/

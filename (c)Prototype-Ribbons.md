@@ -4,6 +4,11 @@
 
 A prototype ribbon indicates to the user what stage the site or page is at in terms of function and allows for the user to feedback.
 
+![screen shot 2018-07-11 at 15 50 20](https://user-images.githubusercontent.com/23170050/42580456-7f1dc642-8522-11e8-9ef4-c59d31e0eebf.png)
+
+![screen shot 2018-07-11 at 15 50 43](https://user-images.githubusercontent.com/23170050/42580478-90bea7d6-8522-11e8-9cd4-dac252fa16d8.png)
+
+
 ### Use of this pattern
 
 - Use the prototype ribbon to indicate if the page or site is at an alpha or beta state of function.

@@ -84,6 +84,7 @@ Modules are built from combining two or more components.
 Pages are built from combining elements, components and modules.
 
 * [[(p)Application Forms]]
+* [[(p)Login]]
 * [[Dashboard]]
 * [[Contact]]
 * [[Application]]
